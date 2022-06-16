@@ -1,5 +1,3 @@
-## Intro to Workstations 
-
 [Workstations](https://precision.fda.gov/docs/workstations) are a class of interactive app on precisionFDA. This guide will focus on TTYD Workstations that provide an Ubuntu command-line terminal interface with sudo privileges and internet access. Importantly, to be able to use Workstations on precisionFDA, you need to request Workstation authorization by emailing precisionfda-support@dnanexus.com. 
 
 
