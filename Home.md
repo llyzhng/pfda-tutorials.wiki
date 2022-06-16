@@ -4,6 +4,6 @@ This repository hosts tutorial documents to walk users through common tasks on p
 
 ## Index
 
-- [Workstations](https://github.com/llyzhng/pfda-tutorials/wiki/Intro-to-Workstations)
+- [Intro Workstations](https://github.com/llyzhng/pfda-tutorials/wiki/Intro-to-Workstations)
 - [Preparing assets]()
-- [Uploading assets]()
+- [Uploading assets](https://github.com/llyzhng/pfda-tutorials/wiki/Uploading-assets-to-precisionFDA)
